@@ -1,0 +1,1 @@
+#Cuadro sinoptico de windows
