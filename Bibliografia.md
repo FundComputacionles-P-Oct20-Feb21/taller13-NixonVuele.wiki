@@ -1,5 +1,5 @@
 # Bibliografia
-![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-NixonVuele/raw/main/Captura%20de%20pantalla%202021-01-20%2023.57.37.png)
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-NixonVuele/raw/main/Bibliografia.png)
 
 CampusMvP. La evolución de Windows, de Windows 1 a Windows 10 https://www.campusmvp.es/recursos/post/La-evolucion-de-Windows-de-Windows-1-a-Windows-10.aspx
 
